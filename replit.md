@@ -4,6 +4,10 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Artifacts
+
+- `taman-seri` — Landing page for Taman Seri Loa Tuwi (family swimming & nature destination in Tenggarong Seberang, Kutai Kartanegara). React + Vite, presentation-only (no backend). Sections: hero slideshow, facilities, visitor moments, location, nearby attractions, ticket banner, Seri Circle membership, news, footer. Mock ticket booking modal.
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces

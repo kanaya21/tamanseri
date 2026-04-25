@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "gYUaQugFiifPjViEoqt5v"
+uri = "file://artifacts/taman-seri/public/images/hero-1.png"
+type = "image"
+title = "Indonesian family swimming tropical pool"
+
+[[generated]]
+id = "YfHUKCj6oJlcBK07DcSO2"
+uri = "file://artifacts/taman-seri/public/images/hero-2.png"
+type = "image"
+title = "Lush tropical lake view"
+
+[[generated]]
+id = "-3eGtxYlTpdxtXxZ_4F40"
+uri = "file://artifacts/taman-seri/public/images/hero-3.png"
+type = "image"
+title = "Hot Indonesian fried snacks"
+
+[[generated]]
+id = "n8-9AARxUEzif0d8_2vgk"
+uri = "file://artifacts/taman-seri/public/images/hero-4.png"
+type = "image"
+title = "Camping tents near lake"
+
+[[generated]]
+id = "kv6JgXDcSpauTwS0bcCif"
+uri = "file://artifacts/taman-seri/public/images/hero-5.png"
+type = "image"
+title = "Golden tourism award trophy"
+
+[[generated]]
+id = "W918K1e8D4F1V7UMdd9Zj"
+uri = "file://artifacts/taman-seri/public/images/facility-1.png"
+type = "image"
+title = "Tropical swimming pool"
+
+[[generated]]
+id = "HQujO8zrUQE7YPNcDJIfR"
+uri = "file://artifacts/taman-seri/public/images/facility-2.png"
+type = "image"
+title = "Lakeside sitting area"
+
+[[generated]]
+id = "TzUPC2FU2pI0dB6kMBGJi"
+uri = "file://artifacts/taman-seri/public/images/facility-3.png"
+type = "image"
+title = "Camping ground near water"
+
+[[generated]]
+id = "IUXYcyX5LnTNEEeD7nRLM"
+uri = "file://artifacts/taman-seri/public/images/facility-4.png"
+type = "image"
+title = "RC boat on lake"
+
+[[generated]]
+id = "lHhzxA6XGvn0Aav6XDhWH"
+uri = "file://artifacts/taman-seri/public/images/facility-5.png"
+type = "image"
+title = "Outdoor mushola in nature"
